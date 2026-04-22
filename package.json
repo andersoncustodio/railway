@@ -1,0 +1,26 @@
+{
+  "name": "@andersoncustodio/railway",
+  "version": "1.0.0",
+  "description": "Railway Oriented Programming for TypeScript",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "test": "tsx --test tests/*.test.ts",
+    "prepublishOnly": "npm run build"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/andersoncustodio/railway.git"
+  },
+  "keywords": ["railway", "result", "outcome", "error-handling", "typescript", "rop"],
+  "author": "Anderson Custódio <npmjs@andersoncustodio.com>",
+  "license": "MIT",
+  "devDependencies": {
+    "tsx": "^4.21.0",
+    "typescript": "^5.4.0"
+  }
+}
